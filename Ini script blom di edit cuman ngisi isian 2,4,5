@@ -1,0 +1,12 @@
+javascript:(function(){
+    for(let radio of document.querySelectorAll("[id='radioX']")) {
+        const radioButtons = radio.querySelectorAll('[type="radio"]');
+        if (radioButtons.length === 2) {
+            radioButtons[0].checked = true;
+        } else if (radioButtons.length === 5) {
+            radioButtons[3].checked = true;
+        } else if (radioButtons.length == 4) {
+            radioButtons[2].checked = true;
+        }
+    }
+})();
